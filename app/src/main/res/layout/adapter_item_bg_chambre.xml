@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<co.ceryle.radiorealbutton.RadioRealButton
+    android:id="@+id/button0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:rrb_drawable="@drawable/asset_bg1"
+    app:rrb_drawableHeight="50dp"
+    app:rrb_drawableWidth="36dp"
+    app:rrb_ripple="true"
+    app:rrb_rippleColor="@color/black"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" />

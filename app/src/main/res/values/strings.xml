@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Power Manager</string>
+
+    <string name="login">Se connecter</string>
+    <string name="sign_up">S\'inscrire</string>
+    <string name="login_email_hint">Adresse mail</string>
+    <string name="login_password_hint">Mot de passe</string>
+    <string name="login_username_hint">Nom utilisateur</string>
+    <string name="login_name_hint">Nom</string>
+    <string name="login_confirm_password_hint">Confirmer mot de passe</string>
+    <string name="internet_error">Vous êtes hors ligne. Veuillez vous connecter svp !</string>
+    <string name="timeout_error">Temps d\'attente dépassé</string>
+    <string name="auth_error">Erreur d\'authentification</string>
+    <string name="failure_permission">Erreur d\'obtention l\'autorisation !</string>
+    <string name="login_prenom_hint">Prénom(s)</string>
+    <string name="phone">Numéros de téléphone</string>
+    <string name="list_module">Liste des modules</string>
+    <string name="list_syntaxe">Liste des syntaxes</string>
+    <string name="delete">Êtes-vous sûre de vouloir supprimer ?</string>
+    <string name="forgot_password">Mot de passe oublié?</string>
+    <string name="remember_me">Se souvenir de moi</string>
+    <string name="don_t_have_an_account">Vous n\\\'avez pas de compte ?</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="dialog_message_etteindre">Voulez vous couper l\'électricité dans cet</string>
+    <string name="dialog_message_allumer">Voulez vous mettre en marche l\'électricité dans cet</string>
+    <string name="dialog_message_intermediaire">Voulez vous actualiser l\'état de l\'électricité pour cet</string>
+    <string name="alarm_notification_channel_id">alarm_notification_channel_id</string>
+
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+   <item
+        android:id="@+id/nav_add"
+        app:showAsAction="always"
+        android:icon="@drawable/baseline_add_24"
+        android:title="Ajouter"
+       android:visible="false"
+        />
+    <item
+        android:id="@+id/nav_update"
+        app:showAsAction="always"
+        android:icon="@drawable/baseline_edit_note_24"
+        android:title="Modifier"
+        android:visible="false"
+        />
+    <item
+        android:id="@+id/nav_deleted"
+        app:showAsAction="always"
+        android:icon="@drawable/baseline_delete"
+        android:title="Supprimer"
+        android:visible="false"
+        />
+</menu>

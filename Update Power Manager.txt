@@ -1,0 +1,23 @@
+Update Power Manager
+
+V1.0
+
+Démarage... 05-01-2024
+
+v1.2
+
+. Modification societe: click sur btn actualiser pour rafraichir				ok
+. Ajouter +225 a l'enregistrement du module							ok
+. Chambre: ajouter aucun lors de l'ajout de chambre dans module et syntaxe			ok
+. Chambre: module avant syntaxe									ok
+. Chambre: aperçu de background lors de l'ajout							ok
+. Chambre: ajouter plus d'image									ok
+. Type équipement ajouter autre									ok
+. Message popup quand on veut allumer la chambre						ok
+. formatage de date pour creation de rdv							ok
+. Reservation: Modification et suppression au niveau de l'administrateur			ok
+. Reservation avec gantt en fonction des appartement						en attente...
+. Paramètre (profil -> Compte) Modifier mes informations					ok
+. Modifier mon mot de passe									ok
+. Superviseur: quand c'est jaune proposer off, on, ou check					ok
+. Home: en admin click sur chambre actualiser l'état de la chambre et rester dessus

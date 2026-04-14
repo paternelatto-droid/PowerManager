@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <ScrollView
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context="com.multiprocess.power_manager.Fragment.SettingFragment"
+        android:background="@color/contentBodyColor">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="30dp">
+
+            <TextView
+                style="@style/viewParent.headerText"
+                android:text="Paramètres" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/profileCircleImageView"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    app:civ_border_width="2dp"
+                    app:civ_border_color="@color/imageBorderColor"
+                    android:src="@drawable/profile"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginRight="10dp"/>
+
+                <TextView
+                    android:id="@+id/userName"
+                    style="@style/viewParent.headerText"
+                    android:text="Latto Paterne"
+                    android:textSize="18sp"
+                    android:layout_toRightOf="@id/profileCircleImageView"
+                    android:layout_marginTop="20dp"/>
+
+                <TextView
+                    android:id="@+id/userEmail"
+                    style="@style/viewParent.headerText"
+                    android:text="ulrichlatto@gmail.com"
+                    android:textSize="16sp"
+                    android:textColor="#5D5C5C"
+                    android:layout_below="@id/userName"
+                    android:layout_toEndOf="@id/profileCircleImageView"/>
+
+                <ImageView
+                    style="@style/viewParent"
+                    android:src="@drawable/ic_more"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"/>
+
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/openSocieteHead"
+                style="@style/viewParent.headerText.settingsMiniTitle"
+                android:text="Paramètre société"/>
+
+            <TextView
+                android:id="@+id/openSociete"
+                style="@style/viewParent.headerText.settingsTextIcon"
+                android:drawableLeft="@drawable/ic_societe"
+                android:layout_marginTop="10dp"
+                android:text="Modifier société" />
+
+            <TextView
+                style="@style/viewParent.headerText.settingsMiniTitle"
+                android:text="Compte"/>
+
+            <TextView
+                android:id="@+id/openUpdateProfil"
+                style="@style/viewParent.headerText.settingsTextIcon"
+                android:drawableLeft="@drawable/ic_edit_profile"
+                android:text="Modifier mes informations" />
+
+            <TextView
+                android:id="@+id/openUpdatePassword"
+                style="@style/viewParent.headerText.settingsTextIcon"
+                android:drawableLeft="@drawable/ic_edit_password"
+                android:layout_marginTop="10dp"
+                android:text="Modifier mon mot de passe" />
+<!--
+
+            <TextView
+                style="@style/viewParent.headerText.settingsMiniTitle"
+                android:text="Notifications"/>
+
+            <androidx.appcompat.widget.SwitchCompat
+                style="@style/settingsText"
+                android:checked="true"
+                android:drawableStart="@drawable/ic_notifications"
+                android:text="Notifications"
+                 />
+-->
+
+            <TextView
+                android:id="@+id/openConfigHead"
+                style="@style/viewParent.headerText.settingsMiniTitle"
+                android:text="Configuration"/>
+
+            <TextView
+                android:id="@+id/openConfig"
+                style="@style/viewParent.headerText.settingsTextIcon"
+                android:drawableLeft="@drawable/ic_setting"
+                android:text="Configuration" />
+
+            <TextView
+                style="@style/viewParent.headerText.settingsMiniTitle"
+                android:text="Déconnexion"/>
+            <TextView
+                android:id="@+id/btDeconnexion"
+                style="@style/viewParent.headerText.settingsTextIcon"
+                android:drawableLeft="@drawable/ic_logout"
+                android:text="Deconnexion" />
+
+
+            <TextView
+                style="@style/viewParent.headerText.settingsMiniTitle"
+                android:text=""
+                android:textAlignment="center"/>
+
+        </LinearLayout>
+    </ScrollView>

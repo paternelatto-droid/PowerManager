@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group android:id="@+id/group0">
+        <item
+            android:id="@+id/pAllumer"
+            android:icon="@drawable/allumer_"
+            android:title="Allumer"
+            app:showAsAction="never"
+            />
+    </group>
+
+    <group android:id="@+id/group1">
+        <item
+            android:id="@+id/pCheck"
+            android:title="Check"
+            android:icon="@drawable/baseline_check"
+            app:showAsAction="never" />
+    </group>
+    <item
+        android:id="@+id/pEtteindre"
+        android:icon="@drawable/baseline_etteint_"
+        android:title="Etteindre" />
+
+</menu>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+     xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cardView_adapter"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="4dp"
+    android:layout_marginRight="4dp"
+    android:layout_marginTop="4dp"
+    android:layout_marginBottom="4dp"
+    android:transitionName="ExampleTransition"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="12dp">
+
+
+    <FrameLayout
+android:id="@+id/frame_profil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/colorAccent"
+        >
+       <!-- <ImageView
+            android:id="@+id/imageClass_adapter"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/darkblue"
+            android:scaleType="centerCrop"/>
+-->
+        <RelativeLayout
+            android:id="@+id/frame_bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingLeft="12dp"
+            android:paddingTop="12dp"
+            android:paddingRight="12dp"
+            android:paddingBottom="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/profil_libelle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Label"
+                android:textColor="@color/white"
+                android:textSize="20dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/profil_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/profil_libelle"
+                android:text="Description"
+                android:textColor="@color/white"
+                android:textSize="@dimen/dim_15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/profil_totalUser"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/profil_description"
+                android:layout_marginTop="20dp"
+                android:text="utilisateur: 0"
+                android:textColor="@color/white" />
+        </RelativeLayout>
+
+    </FrameLayout>
+</androidx.cardview.widget.CardView>

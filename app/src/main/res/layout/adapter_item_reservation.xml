@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/dim_4dp"
+    android:layout_marginStart="@dimen/dim_8dp"
+    android:layout_marginEnd="@dimen/dim_8dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvReservation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dim_16dp"
+        android:layout_marginLeft="@dimen/dim_16dp"
+        app:cardBackgroundColor="@color/white"
+        app:cardElevation="0dp"
+        app:cardCornerRadius="@dimen/dim_14dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="@dimen/dim_40dp"
+            android:paddingLeft="@dimen/dim_40dp"
+            android:paddingTop="@dimen/dim_16dp"
+            android:paddingEnd="@dimen/dim_16dp"
+            android:paddingRight="@dimen/dim_16dp"
+            android:paddingBottom="@dimen/dim_16dp">
+
+            <!-- <androidx.appcompat.widget.AppCompatImageView
+                 android:id="@+id/img"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 app:layout_constraintBottom_toBottomOf="parent"
+                 app:layout_constraintEnd_toEndOf="parent"
+                 app:layout_constraintTop_toTopOf="parent"
+                 android:src="@drawable/baseline_arrow_drop_down_24"/>-->
+            <TextView
+                android:id="@+id/tvReservName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/dim_8dp"
+                android:layout_marginRight="@dimen/dim_8dp"
+                android:text="Réservation 00"
+                android:textColor="@color/darkblue"
+                android:textSize="@dimen/dim_14sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/imgTime"
+                android:layout_width="@dimen/dim_12dp"
+                android:layout_height="@dimen/dim_12dp"
+                android:layout_marginTop="@dimen/dim_4dp"
+                android:src="@drawable/alarm"
+                android:layout_marginEnd="@dimen/dim_16dp"
+                app:layout_constraintStart_toStartOf="@id/tvReservName"
+                app:layout_constraintTop_toBottomOf="@id/tvReservName"
+                app:tint="@color/deeppurple" />
+            <TextView
+                android:id="@+id/tvReservPeriode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Actif depuis"
+                android:textColor="@color/deeppurple"
+                android:textSize="@dimen/dim_10sp"
+                app:layout_constraintBottom_toBottomOf="@id/imgTime"
+                app:layout_constraintStart_toEndOf="@id/imgTime"
+                app:layout_constraintTop_toTopOf="@id/imgTime" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvLogoEquip"
+        android:layout_width="@dimen/dim_50dp"
+        android:layout_height="@dimen/dim_50dp"
+        app:cardBackgroundColor="@color/yello"
+        app:cardCornerRadius="@dimen/dim_14dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:id="@+id/imgReservAppart"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"/>
+
+    </androidx.cardview.widget.CardView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

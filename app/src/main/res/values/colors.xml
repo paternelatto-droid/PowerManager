@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_color">#ffa000</color>
+
+    <color name="etat_allumer">#4CAF50</color>
+    <color name="etat_etteint">#a9a9a9</color>
+    <color name="etat_intermediaire">#FBE200</color>
+
+    <!-- Slim switch disabled state. -->
+    <color name="colorControlNormalDisabled">#D2D2D2</color>
+    <color name="contentDividerLine">#e0e0e0</color>
+    <color name="contentBadgeTitle">#a9a9a9</color>
+    <color name="titleBadgeTitle">#adafb1</color>
+    <color name="titleBadgeText">#adafb1</color>
+    <!--<color name="contentBodyColor">#FCFCFC</color>-->
+    <color name="contentBodyColor">#f1f4fd</color>
+    <color name="imageBorderColor">#E01E7A</color>
+
+    <color name="lightgray">#ededed</color>
+    <color name="deeppurple">#7c4dff</color>
+    <color name="yello">#ffb300</color>
+    <color name="green">#1B8109</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="darkblue">#23283a</color>
+    <color name="pink">#fe104d</color>
+    <color name="text_color_dark">#E1000000</color>
+
+
+    <color name="transparent">#00ffffff</color>
+    <color name="bgGradientStart">#000000</color>
+    <color name="bgGradientEnd">#d8000000</color>
+
+    <color name="headGradientStart">#00ffffff</color>
+    <color name="headGradientCenter">#00ffffff</color>
+    <color name="headGradientEnd">#96000000</color>
+
+    <color name="bgSolidDark">#55000000</color>
+    <color name="colorListDivider">#e6e6e6</color>
+    <color name="deep_orange_700">#F2FB90</color>
+    <color name="deep_orange_50">#CDDC39</color>
+    <color name="deep_orange_300">#FFC107</color>
+    <color name="stroke_selector">#D8D7D6</color>
+    <color name="solid_selector">#3F51B5</color>
+
+</resources>
